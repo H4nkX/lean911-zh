@@ -1,0 +1,4 @@
+*.tmp
+.tmp_*
+Thumbs.db
+.DS_Store
